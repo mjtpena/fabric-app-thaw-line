@@ -1,0 +1,55 @@
+1
+00:00:03,203 --> 00:00:06,776
+When offices close for the holiday and thermostats drop
+
+2
+00:00:06,776 --> 00:00:10,673
+to five degrees, pipes quietly freeze before anyone returns.
+
+3
+00:00:11,641 --> 00:00:14,687
+Thaw Line models every pipe run in a building on
+
+4
+00:00:14,687 --> 00:00:18,811
+an isometric blueprint, showing frost creeping from exposed ends.
+
+5
+00:00:19,615 --> 00:00:22,325
+Switch to the Ice fraction lens to see which
+
+6
+00:00:22,325 --> 00:00:25,405
+runs cross sixty percent ice and enter burst risk.
+
+7
+00:00:26,219 --> 00:00:32,449
+The Today panel ranks pipes reaching burst risk, occupied buildings, and silent sensors.
+
+8
+00:00:33,250 --> 00:00:35,687
+Preview a trickle drip or heat trace right
+
+9
+00:00:35,687 --> 00:00:38,530
+on the blueprint before logging the field action.
+
+10
+00:00:39,334 --> 00:00:42,724
+Switch between Manager and Technician views with a single click.
+
+11
+00:00:43,530 --> 00:00:47,418
+In Thermowell, golden-section calibration fits each pipe
+
+12
+00:00:47,418 --> 00:00:50,750
+loss factor directly to surface sensor readings.
+
+13
+00:00:51,563 --> 00:00:56,325
+On the Closure sheet, signing off a building with unprotected burst-risk pipes
+
+14
+00:00:56,325 --> 00:01:00,233
+is blocked without an admin reason of thirty characters or more.
